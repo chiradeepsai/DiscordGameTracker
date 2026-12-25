@@ -29,3 +29,4 @@ typing-extensions==3.7.4.3
 urllib3==1.26.5
 webencodings==0.5.1
 yarl==1.6.3
+updated
